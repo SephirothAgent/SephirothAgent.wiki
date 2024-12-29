@@ -1,7 +1,5 @@
 ### in process...
 
-Welcome to the SephirothAgent wiki!
+Hard skills:
 
-Hard skills
-
-Soft skills
+Soft skills:
