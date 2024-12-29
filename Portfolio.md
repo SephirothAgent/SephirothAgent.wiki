@@ -1,5 +1,3 @@
-# in process...
+### Hard skills:
 
-Hard skills:
-
-Soft skills:
+### Soft skills:
