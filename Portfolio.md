@@ -1,19 +1,37 @@
-### Hard skills:
+<div id="header" align="center">
+  <h3>- HARD SKILLS -</h3>
+</div>
 
-#### Senior Narrative Designer:
-> My Experience: Destiel's Regret, Sephiroth: Runo & Sephiroth: Ellen, The Spectrum Of The Excellence
+### ㅤㅤㅤSenior Narrative Designer:
+My Experience: Destiel's Regret, Sephiroth: Runo & Sephiroth: Ellen, The Spectrum Of The Excellence
 
-#### Senior Level & Character Designer
-#### Senior Illustrator: Photo-, 3D- and AI-bashing
-#### Senior QA/Tester
-#### Senior Project & Community Manager
-#### Middle Game Designer: I contributed to 30+ projects.
-#### Junior UX/UI Designer
-#### Refactoring & Maintenance & Reverse Engineering 
-#### Audio Programming
+### ㅤㅤㅤSenior Level & Character Designer
 
-***
 
-### Soft skills:
+### ㅤㅤㅤSenior Illustrator: Photo-, 3D- and AI-bashing
 
-- Localization & Correction: I have 6 books, and im famous russian author
+
+### ㅤㅤㅤSenior QA/Tester
+
+
+### ㅤㅤㅤSenior Project & Community Manager
+
+
+### ㅤㅤㅤMiddle Game Designer: I contributed to 30+ projects.
+
+
+### ㅤㅤㅤJunior UX/UI Designer
+
+
+### ㅤㅤㅤRefactoring & Maintenance & Reverse Engineering 
+
+
+### ㅤㅤㅤAudio Programming
+
+
+<div id="header" align="center">
+  <h3>- SOFT SKILLS -</h3>
+</div>
+
+### ㅤㅤㅤLocalization & Correction: 
+I have 6 books, and im famous russian author
