@@ -25,7 +25,8 @@ My Experience: Destiel's Regret, Sephiroth: Runo & Sephiroth: Ellen, The Spectru
 
 ㅤ
 
-### ㅤㅤㅤMiddle Game Designer: I contributed to 30+ projects.
+### ㅤㅤㅤMiddle Game Designer: 
+I contributed to 30+ projects.
 
 ㅤ
 
