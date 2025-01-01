@@ -13,7 +13,8 @@ My Experience: Destiel's Regret, Sephiroth: Runo & Sephiroth: Ellen, The Spectru
 
 ㅤ
 
-### ㅤㅤㅤSenior Illustrator: Photo-, 3D- and AI-bashing
+### ㅤㅤㅤSenior Illustrator:
+Photo-, 3D- and AI-bashing
 
 ㅤ
 
