@@ -4,7 +4,7 @@
 
 ㅤ
 
-### ㅤㅤㅤSenior Narrative Designer:
+### ㅤㅤㅤSenior Narrative Designer
 My Experience: Destiel's Regret, Sephiroth: Runo & Sephiroth: Ellen, The Spectrum Of The Excellence
 
 ㅤ
@@ -47,5 +47,5 @@ My Experience: Destiel's Regret, Sephiroth: Runo & Sephiroth: Ellen, The Spectru
 
 ㅤ
 
-### ㅤㅤㅤLocalization & Correction: 
+### ㅤㅤㅤLocalization & Correction
 I have 6 books, and im famous russian author
