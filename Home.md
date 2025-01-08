@@ -15,8 +15,8 @@ My Experience: Destiel's Regret, Sephiroth: Runo & Sephiroth: Ellen, The Spectru
 
 ㅤ
 
-### ㅤㅤㅤ[Senior Illustrator](https://github.com/SephirothAgent/SephirothAgent/wiki/arts):
-Photo-, 3D- and AI-bashing
+### ㅤㅤㅤ[Senior Illustrator](https://www.artstation.com/fatiel):
+Check my ArtStation profile
 
 ㅤ
 
